@@ -1,0 +1,92 @@
+🔎 Pregunta: ¿Qué dice el Artículo 1 de la Constitución?
+📄 Mejor chunk:
+Artículo 2. La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles, y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas.
+📊 Score: 0.8681077
+
+🔎 Pregunta: ¿Cuál es la forma política del Estado español?
+📄 Mejor chunk:
+Artículo 1. 1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político. 2. La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado. 3. La forma política del Estado español es la Monarquía parlamentaria.
+📊 Score: 0.87024176
+
+🔎 Pregunta: ¿Dónde reside la soberanía nacional?
+📄 Mejor chunk:
+Artículo 1. 1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político. 2. La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado. 3. La forma política del Estado español es la Monarquía parlamentaria.
+📊 Score: 0.8248412
+
+🔎 Pregunta: ¿Cuál es la capital del Estado?
+📄 Mejor chunk:
+Artículo 137. El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.
+📊 Score: 0.7910279
+
+🔎 Pregunta: ¿Qué idioma es oficial en España?
+📄 Mejor chunk:
+Artículo 3. 1. El castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el derecho a usarla. 2. Las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos. 3. La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural que será objeto de especial respeto y protección.
+📊 Score: 0.8613906
+
+🔎 Pregunta: ¿Qué derechos fundamentales se reconocen relacionados con la vida?
+📄 Mejor chunk:
+Artículo 10. 1. La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social. 2. Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España. CAPÍTULO PRIMERO De los españoles y los extranjeros📊 Score: 0.8461251
+
+🔎 Pregunta: ¿Qué garantías existen sobre la libertad personal?
+📄 Mejor chunk:
+Artículo 16. 1. Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley. 2. Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias. 3. Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones.
+📊 Score: 0.8325761
+
+🔎 Pregunta: ¿Qué dice la Constitución sobre la igualdad de los ciudadanos?
+📄 Mejor chunk:
+Artículo 14. Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social. Sección 1.a De los derechos fundamentales y de las libertades públicas
+📊 Score: 0.8571562
+
+🔎 Pregunta: ¿Cómo protege la Constitución la libertad de expresión?
+📄 Mejor chunk:
+Artículo 20. 1. Se reconocen y protegen los derechos: a) A expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción. b) A la producción y creación literaria, artística, científica y técnica. c) A la libertad de cátedra. d) A comunicar o recibir libremente información veraz por cualquier medio de difusión. La ley regulará el derecho a la cláusula de conciencia y al secreto profesional en el ejercicio de estas libertades. 2. El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura previa. 3. La ley regulará la organización y el control parlamentario de los medios de comunicación social dependientes del Estado o de cualquier ente público y garantizará el acceso a dichos medios de los grupos sociales y políticos significativos, respetando el pluralismo de la sociedad y de las diversas lenguas de España. 4. Estas libertades tienen su límite en el respeto a los derechos reconocidos en este Título, en los preceptos de las leyes que lo desarrollen y, especialmente, en el derecho al honor, a la intimidad, a la propia imagen y a la protección de la juventud y de la infancia. 5. Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.
+📊 Score: 0.85766137
+
+🔎 Pregunta: ¿Qué derechos tienen los ciudadanos en relación con la educación y el trabajo?
+📄 Mejor chunk:
+Artículo 35. 1. Todos los españoles tienen el deber de trabajar y el derecho al trabajo, a la libre elección de profesión u oficio, a la promoción a través del trabajo y a una remuneración suficiente para satisfacer sus necesidades y las de su familia, sin que en ningún caso pueda hacerse discriminación por razón de sexo. 2. La ley regulará un estatuto de los trabajadores.
+📊 Score: 0.84494907
+
+🔎 Pregunta: ¿Qué papel tienen los poderes públicos en la igualdad y bienestar social?
+📄 Mejor chunk:
+Artículo 40. 1. Los poderes públicos promoverán las condiciones favorables para el progreso social y económico y para una distribución de la renta regional y personal más equitativa, en el marco de una política de estabilidad económica. De manera especial realizarán una política orientada al pleno empleo. 2. Asimismo, los poderes públicos fomentarán una política que garantice la formación y readaptación profesionales; velarán por la seguridad e higiene en el trabajo y garantizarán el descanso necesario, mediante la limitación de la jornada laboral, las vacaciones periódicas retribuidas y la promoción de centros adecuados.
+📊 Score: 0.84611106
+
+🔎 Pregunta: ¿Qué garantías existen para los derechos fundamentales y cómo se protegen?
+📄 Mejor chunk:
+Artículo 10. 1. La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social. 2. Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España. CAPÍTULO PRIMERO De los españoles y los extranjeros📊 Score: 0.8419059
+
+🔎 Pregunta: ¿Puedo ser detenido sin motivo en España?
+📄 Mejor chunk:
+Artículo 139. 1. Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado. 2. Ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español. CAPÍTULO SEGUNDO De la Administración Local
+📊 Score: 0.8294623
+
+🔎 Pregunta: ¿Me pueden obligar a decir mi religión?
+📄 Mejor chunk:
+Artículo 16. 1. Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley. 2. Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias. 3. Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones.
+📊 Score: 0.84415317
+
+🔎 Pregunta: ¿Puedo expresarme libremente en España?
+📄 Mejor chunk:
+Artículo 19. Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional. Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca. Este derecho no podrá ser limitado por motivos políticos o ideológicos.
+📊 Score: 0.8475594
+
+🔎 Pregunta: ¿El Estado puede quitarme mis bienes?
+📄 Mejor chunk:
+Artículo 33. 1. Se reconoce el derecho a la propiedad privada y a la herencia. 2. La función social de estos derechos delimitará su contenido, de acuerdo con las leyes. 3. Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes.
+📊 Score: 0.836962
+
+🔎 Pregunta: ¿La Constitución permite la pena de muerte?
+📄 Mejor chunk:
+Artículo 15. Todos tienen derecho a la vida y a la integridad física y moral, sin que, en ningún caso, puedan ser sometidos a tortura ni a penas o tratos inhumanos o degradantes. Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.
+📊 Score: 0.85019755
+
+🔎 Pregunta: ¿España es una república?
+📄 Mejor chunk:
+Artículo 1. 1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político. 2. La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado. 3. La forma política del Estado español es la Monarquía parlamentaria.
+📊 Score: 0.8463284
+
+🔎 Pregunta: ¿Los extranjeros pueden votar en elecciones generales?
+📄 Mejor chunk:
+Artículo 13. 1. Los extranjeros gozarán en España de las libertades públicas que garantiza el presente Título en los términos que establezcan los tratados y la ley. 2. Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales. 3. La extradición sólo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad. Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo. 4. La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España. CAPÍTULO SEGUNDO Derechos y libertades
+📊 Score: 0.8157115
